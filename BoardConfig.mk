@@ -14,9 +14,6 @@ DEVICE_PATH := device/oneplus/wly
 # Assert
 # TARGET_OTA_ASSERT_DEVICE := OP591BL1,OP594DL1
 
-# Display
-TARGET_SCREEN_DENSITY := 450
-
 # Kernel
 TARGET_KERNEL_ADDITIONAL_FLAGS += CONFIG_WLY_DTB=y
 
@@ -25,7 +22,8 @@ TARGET_ODM_PROP += $(DEVICE_PATH)/properties/odm.prop
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/properties/vendor.prop
 
 # Recovery
-TARGET_RECOVERY_UI_MARGIN_HEIGHT := 103
+TARGET_RECOVERY_DENSITY := xxhdpi
+TARGET_RECOVERY_UI_MARGIN_HEIGHT := 126
 
 # Include the proprietary files BoardConfig.
 include vendor/oneplus/wly/BoardConfigVendor.mk
