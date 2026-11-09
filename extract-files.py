@@ -43,7 +43,8 @@ lib_fixups: lib_fixups_user_type = {
 
 blob_fixups: blob_fixups_user_type = {
     'odm/etc/camera/CameraHWConfiguration.config': blob_fixup()
-        .regex_replace('SystemCamera =  0;  0;  1;  1;  1;', 'SystemCamera =  0;  0;  0;  0;  0;'),
+        .regex_replace('SystemCamera =  0;  0;  1;  1;  1;', 'SystemCamera =  0;  0;  0;  0;  0;')
+        .regex_replace('SystemCamera    = com.oplus.camera', 'SystemCamera    = org.lineageos.aperture'),
    (
         'odm/etc/libnfc-mtp-SN100.conf_20846',
         'odm/etc/libnfc-mtp-SN100.conf_20847'
