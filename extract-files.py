@@ -57,6 +57,11 @@ blob_fixups: blob_fixups_user_type = {
         'odm/lib64/libCS.so',
         'odm/lib64/libSuperRaw.so',
         'odm/lib64/libYTCommon.so',
+        'odm/lib64/libPerfectColor.so',
+        'odm/lib64/libCOppLceTonemapAPI.so',
+        'odm/lib64/libSuperRaw.so',
+        'odm/lib64/libYTCommon.so',
+        'odm/lib64/libaps_frame_registration.so',
         'odm/lib64/libyuv2.so'
     ): blob_fixup()
         .replace_needed('libstdc++.so', 'libstdc++_vendor.so'),
@@ -98,15 +103,6 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
     'vendor/etc/libnfc-nci.conf': blob_fixup()
         .regex_replace('NFC_DEBUG_ENABLED=1', 'NFC_DEBUG_ENABLED=0'),
-    (
-        'odm/lib64/libPerfectColor.so',
-        'odm/lib64/libCOppLceTonemapAPI.so',
-        'odm/lib64/libSuperRaw.so',
-        'odm/lib64/libYTCommon.so',
-        'odm/lib64/libaps_frame_registration.so',
-        'odm/lib64/libyuv2.so'
-     ): blob_fixup()
-        .replace_needed('libstdc++.so', 'libstdc++_vendor.so'),
     'vendor/lib64/libcamximageformatutils.so': blob_fixup()
         .replace_needed('vendor.qti.hardware.display.config-V2-ndk_platform.so', 'vendor.qti.hardware.display.config-V2-ndk.so'),
     'odm/lib64/vendor.oplus.hardware.sendextcamcmd-V1-service-impl.so': blob_fixup()
