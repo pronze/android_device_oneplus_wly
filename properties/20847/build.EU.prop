@@ -1,0 +1,10 @@
+# Device info
+ro.product.odm.model=NE2213
+ro.product.odm.name=NE2213EEA
+ro.product.odm.device=OP516FL1
+ro.vendor.oplus.regionmark=EUEX
+ro.vendor.oplus.radio.sar_regionmark=EUEX
+
+# NFC
+persist.vendor.nfc.config_file_name=libnfc-mtp-SN100.conf_20847
+persist.vendor.nfc.fw_file_name=sn100u_20847
