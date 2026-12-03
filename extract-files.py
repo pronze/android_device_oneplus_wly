@@ -53,7 +53,7 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('android.hardware.biometrics.common-V1-ndk_platform.so', 'android.hardware.biometrics.common-V1-ndk.so')
         .replace_needed('android.hardware.biometrics.face-V1-ndk_platform.so', 'android.hardware.biometrics.face-V1-ndk.so'),
     'odm/etc/camera/CameraHWConfiguration.config': blob_fixup()
-        .regex_replace('SystemCamera =  0;  0;  0;  1;  0;  1;', 'SystemCamera =  0;  0;  0;  0;  0;  0;'),
+        .regex_replace('SystemCamera =  0;  0;  1;  1;  1;', 'SystemCamera =  0;  0;  0;  0;  0;'),
    (
         'odm/etc/libnfc-mtp-SN100.conf_20846',
         'odm/etc/libnfc-mtp-SN100.conf_20847'
