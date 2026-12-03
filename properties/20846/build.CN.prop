@@ -1,0 +1,9 @@
+# Device info
+ro.product.odm.device=OP516FL1
+ro.product.odm.model=OP516FL1
+ro.product.odm.name=NE2213CN
+ro.vendor.oplus.regionmark=CN
+
+# NFC
+persist.vendor.nfc.config_file_name=libnfc-mtp-SN100.conf_20846
+persist.vendor.nfc.fw_file_name=sn100u_20846
