@@ -44,12 +44,12 @@ lib_fixups: lib_fixups_user_type = {
 blob_fixups: blob_fixups_user_type = {
     'odm/etc/camera/CameraHWConfiguration.config': blob_fixup()
         .regex_replace('SystemCamera =  0;  0;  0;  1;  0;  1;', 'SystemCamera =  0;  0;  0;  0;  0;  0;'),
-    (
-        'odm/etc/libnfc-mtp-SN100.conf_22811',
-        'odm/etc/libnfc-mtp-SN100.conf_22861'
+   (
+        'odm/etc/libnfc-mtp-SN100.conf_20846',
+        'odm/etc/libnfc-mtp-SN100.conf_20847'
     ): blob_fixup()
-        .regex_replace('(NXPLOG_.*_LOGLEVEL)=0x03', '\\1=0x02')
-        .regex_replace('NFC_DEBUG_ENABLED=1', 'NFC_DEBUG_ENABLED=0'),
+        .binary_regex_replace(b'(NXPLOG_.*_LOGLEVEL)=0x03', b'\\1=0x02')
+        .binary_regex_replace(b'NFC_DEBUG_ENABLED=1', b'NFC_DEBUG_ENABLED=0'),
     'odm/lib64/libAlgoProcess.so': blob_fixup()
         .replace_needed('android.hardware.graphics.common-V2-ndk_platform.so', 'android.hardware.graphics.common-V7-ndk.so'),
     (
