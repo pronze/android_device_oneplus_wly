@@ -12,7 +12,7 @@ include device/oneplus/sm8450-common/BoardConfigCommon.mk
 DEVICE_PATH := device/oneplus/wly
 
 # Assert
-# TARGET_OTA_ASSERT_DEVICE := OP591BL1,OP594DL1
+TARGET_OTA_ASSERT_DEVICE := OP516EL1,OP516FL1
 
 # Display
 TARGET_SCREEN_DENSITY := 450
